@@ -1,1 +1,0 @@
-# Teto-Preto-Ink
